@@ -7,6 +7,7 @@
 <a href="https://linkedin.com/in/dominic-w-3673523b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/domwokorach?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories" /></a>
 <a href="https://github.com/domwokorach/DW-Professional/actions"><img src="https://img.shields.io/badge/Engineering_Evidence-3974C6?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="Engineering evidence" /></a>
+<a href="https://drive.google.com/file/d/1YWKRLMAINetV9M3bRRHIk8Z7tphtbTXu/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View_CV-164E82?style=for-the-badge&amp;logo=googledrive&amp;logoColor=white" alt="View résumé / CV" /></a>
 </div>01 / About me
 Software Engineer · Full Stack Developer · Frontend Engineer
 
