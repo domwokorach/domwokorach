@@ -1,153 +1,269 @@
-<!-- GitHub profile README: domwokorach/domwokorach -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081124,45:164E82,75:5B21B6,100:E44C8C&amp;height=270&amp;section=header&amp;text=DOMINIC%20WOKORACH&amp;fontSize=50&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=SOFTWARE%20DEVELOPER%20%7C%20DESIGN-DRIVEN%20BUILDER&amp;descSize=16&amp;descAlignY=57&amp;animation=twinkling" alt="Animated gradient banner introducing Dominic Wokorach, software developer and design-driven builder" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081124,50:164E82,100:5B21B6&height=220&section=header&text=DOMINIC%20WOKORACH&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Dominic Wokorach — Software Engineer and Full Stack Developer"/>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3400&amp;pause=1100&amp;color=7C8CFF&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=50&amp;lines=Designing+interfaces+that+feel+alive;Building+reliable+APIs+and+developer+tools;Exploring+maps%2C+AI+agents%2C+and+data" alt="Animated typing text describing interface design, APIs, maps and AI projects" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1500&color=3974C6&center=true&vCenter=true&width=800&lines=Software+Engineering+%26+Full+Stack+Development;Frontend+Engineering+%26+Accessible+Design;API+Development+%26+Database+Engineering;Automated+Testing+%26+CI%2FCD" alt="Software engineering disciplines"/>
 
-**Design carefully. Build thoughtfully. Keep learning.**
-
-<a href="https://github.com/domwokorach"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" /></a>
-<a href="https://linkedin.com/in/dominic-w-3673523b"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile" /></a>
-<a href="https://x.com/do3inic"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X profile" /></a>
-
-<br />
-
-<img src="https://img.shields.io/github/followers/domwokorach?label=Followers&amp;style=flat-square&amp;color=2563eb" alt="GitHub follower count" />
-<img src="https://komarev.com/ghpvc/?username=domwokorach&amp;style=flat-square&amp;color=7c3aed&amp;label=Profile+views" alt="GitHub profile view count" />
-<img src="https://img.shields.io/badge/Open%20source-Projects-06B6D4?style=flat-square" alt="Open-source projects" />
+[![Portfolio](https://img.shields.io/badge/Portfolio-164E82?style=for-the-badge&logo=vercel&logoColor=white)](https://www.dominicwokorach.me/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dominic-w-3673523b)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/domwokorach)
 
 </div>
 
 ---
 
-## 01 / The person behind the projects
+## 👨‍💻 About Me
 
-I'm Dominic, a developer with an interest in **the intersection of engineering, design, and useful products**. I build web interfaces, API-backed applications, mapping tools, and AI-driven prototypes. I care about the details that make software easier to understand and maintain.
+**Software Engineer | Full Stack Developer | Frontend Engineer**
 
-| What I do | What I focus on |
-| :--- | :--- |
-| **Build experiences** | Responsive interfaces, practical interactions, and accessible UI patterns. |
-| **Connect systems** | API design, data fetching, server-side integration, and clear boundaries. |
-| **Explore new ideas** | Maps, AI agents, data visualisation, and developer tooling. |
-| **Share the process** | Open-source code, experiments, and reusable approaches. |
+I build accessible, API-driven web and mobile applications with an emphasis on reliable software, thoughtful interface design and maintainable architecture.
 
-## 02 / Featured work
+My portfolio spans fintech, banking, transaction monitoring, telecommunications, people operations and developer tooling.
 
-Projects from my public repositories. Each link opens the source, so you can explore the architecture and implementation.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🪟 <a href="https://github.com/domwokorach/Portfolio-Wokorach">macOS-inspired Portfolio</a></h3>
-<p>A desktop-style portfolio exploring layered surfaces, transitions, and interactive UI design.</p>
-<p><strong>Stack:</strong> React · TypeScript · Zustand · UnoCSS · Vite</p>
-<p><a href="https://github.com/domwokorach/Portfolio-Wokorach">Explore repository →</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>📰 <a href="https://github.com/domwokorach/The-Daily-Wire">The Daily Wire</a></h3>
-<p>A UK-focused news platform combining articles, weather, football data, and search through its own API.</p>
-<p><strong>Stack:</strong> React · Express · TanStack Query · TypeScript</p>
-<p><a href="https://github.com/domwokorach/The-Daily-Wire">Explore repository →</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>✈️ <a href="https://github.com/domwokorach/Real-Time-Flight-Tracker">Real-Time Flight Tracker</a></h3>
-<p>Aircraft positions displayed on an interactive map using data from the OpenSky Network.</p>
-<p><strong>Stack:</strong> React · TypeScript · Mapbox GL · react-map-gl</p>
-<p><a href="https://github.com/domwokorach/Real-Time-Flight-Tracker">Explore repository →</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>🤖 <a href="https://github.com/domwokorach/Booking-Meeting-Room-AI-Agent">Meeting Room AI Agent</a></h3>
-<p>A conversational room-booking prototype with workflow state, availability checks, and clarification loops.</p>
-<p><strong>Stack:</strong> Python · Flask · LangGraph · Groq</p>
-<p><a href="https://github.com/domwokorach/Booking-Meeting-Room-AI-Agent">Explore repository →</a></p>
-</td>
-</tr>
-</table>
-
-<p align="center"><a href="https://github.com/domwokorach?tab=repositories"><strong>Discover more repositories →</strong></a></p>
-
-## 03 / Toolkit
-
-<div align="center">
-
-<a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,figma,nodejs,python,postgres,mongodb,docker,git,github,aws&amp;perline=8" alt="Technology icons for React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Figma, Node.js, Python, PostgreSQL, MongoDB, Docker, Git, GitHub, and AWS" /></a>
-
-</div>
-
-| Discipline | Technologies and tools |
-| :--- | :--- |
-| **Frontend & visual design** | [React](https://react.dev/), [Next.js](https://nextjs.org/), [TypeScript](https://www.typescriptlang.org/), [Tailwind CSS](https://tailwindcss.com/), [Material UI](https://mui.com/), [Figma](https://www.figma.com/) |
-| **Backend & APIs** | [Node.js](https://nodejs.org/), [Express](https://expressjs.com/), [NestJS](https://nestjs.com/), [FastAPI](https://fastapi.tiangolo.com/), [GraphQL](https://graphql.org/) |
-| **Data & infrastructure** | [PostgreSQL](https://www.postgresql.org/), [MongoDB](https://www.mongodb.com/), [Prisma](https://www.prisma.io/), [Docker](https://www.docker.com/), [GitHub Actions](https://github.com/features/actions) |
-| **Quality & testing** | [Jest](https://jestjs.io/), [Testing Library](https://testing-library.com/), [Playwright](https://playwright.dev/) |
-
-*These are areas represented across my profile and projects, not runtime dependencies of this README repository.*
-
-## 04 / Contributions in motion
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="96%" alt="Animated 3D GitHub contributions graph in a dark rainbow theme" />
-
-<sub>Generated from GitHub contributions and updated through a scheduled workflow.</sub>
-
-</div>
-
-### GitHub activity
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=domwokorach&amp;rank_icon=percentile&amp;include_all_commits=true&amp;theme=github_dark" width="54%" alt="GitHub activity statistics for domwokorach" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=domwokorach&amp;layout=compact&amp;langs_count=6&amp;theme=github_dark" width="42%" alt="Most-used languages across public repositories" />
-
-</div>
-
-## 05 / Under the hood
-
-The [profile README](./README.md) is GitHub-flavoured Markdown with a small amount of HTML for layout. There is no client-side JavaScript application or build pipeline in this repository.
-
-- **Animated SVGs.** The [3D contribution graphics](./profile-3d-contrib/) use vector shapes and some variants include CSS keyframe animations. See [MDN: SVG](https://developer.mozilla.org/en-US/docs/Web/SVG) and [MDN: CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations).
-- **Daily automation.** The [profile-3d workflow](./.github/workflows/profile-3d.yml) uses a scheduled [GitHub Actions](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax) run, plus manual dispatch, to regenerate and commit contribution graphics.
-- **No inline scripts.** Dynamic visuals are embedded as SVG images, including [Capsule Render](https://github.com/kyechan99/capsule-render) for the header and [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) for the typing animation. Read more about the [HTML image element on MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img).
-- **Additional visual services.** [Shields.io](https://shields.io/), [Skill Icons](https://github.com/tandpfun/skill-icons), [GitHub Stats Extended](https://github-stats-extended.vercel.app/), and [GitHub Profile Views Counter](https://github.com/antonkomarev/github-profile-views-counter) supply external image cards and badges.
-- **Typography.** The typing animation requests [Fira Code](https://github.com/tonsky/FiraCode). The locally generated SVGs use [Ubuntu](https://fonts.google.com/specimen/Ubuntu), with Helvetica, Arial, and sans-serif fallbacks. Neither font is bundled in this repository.
-
-<details>
-<summary><strong>Explore repository structure</strong></summary>
-
-```text
-domwokorach/
-├── README.md
-├── .github/
-│   └── workflows/
-└── profile-3d-contrib/
-```
-
-- [.github/workflows/](./.github/workflows/) stores the scheduled contribution-generation workflow.
-- [profile-3d-contrib/](./profile-3d-contrib/) contains dark, seasonal, static, and animated 3D SVG variations.
-
-</details>
+- 🌐 Full-stack web and mobile development
+- ⚙️ REST API development and system integration
+- 🗄️ Database architecture and data integrity
+- 🧪 Automated testing and quality assurance
+- 🚀 CI/CD pipelines and deployment automation
+- 🔐 Application security and accessibility
+- 🎨 UI/UX engineering and design systems
 
 ---
 
+## 💻 Technology Stack
+
+### Frontend Engineering
+
+![Frontend technologies](https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vue,vite&perline=9)
+
+React · Next.js · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind CSS · Vue · Vite
+
+### Backend Engineering
+
+![Backend technologies](https://skillicons.dev/icons?i=nodejs,express,python,fastapi,java,spring,nestjs,graphql&perline=8)
+
+Node.js · Express · Python · FastAPI · Java · Spring Boot · NestJS · GraphQL
+
+### Database Engineering
+
+![Database technologies](https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma&perline=8)
+
+PostgreSQL · MongoDB · MySQL · Redis · Prisma
+
+### DevOps & Cloud Infrastructure
+
+![DevOps technologies](https://skillicons.dev/icons?i=git,github,githubactions,jenkins,docker,aws,vercel,linux,bash&perline=9)
+
+Git · GitHub · GitHub Actions · Jenkins · Docker · AWS · Vercel · Linux
+
+### Mobile Development & UI/UX
+
+![Design technologies](https://skillicons.dev/icons?i=react,ts,figma,materialui&perline=8)
+
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+React Native · Expo · Figma · Material UI · Design Systems
+
+---
+
+## 🧪 Automated Testing & Quality Assurance
+
 <div align="center">
 
-### Have an idea worth building?
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![axe-core](https://img.shields.io/badge/axe--core-Accessibility-663399?style=for-the-badge)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=for-the-badge&logo=lighthouse&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+![CodeQL](https://img.shields.io/badge/CodeQL-Security-181717?style=for-the-badge&logo=github&logoColor=white)
+![npm Audit](https://img.shields.io/badge/npm-Audit-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![k6](https://img.shields.io/badge/k6-Performance-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
 
-I enjoy exchanging ideas about web engineering, interface design, AI tools, and open source.
+</div>
 
-<a href="https://linkedin.com/in/dominic-w-3673523b"><img src="https://img.shields.io/badge/Let's%20connect-LinkedIn-2563EB?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with Dominic on LinkedIn" /></a>
-<a href="https://github.com/domwokorach?tab=repositories"><img src="https://img.shields.io/badge/Explore-the%20code-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Dominic's repositories" /></a>
+| Objective | Testing approach |
+|---|---|
+| 🧩 Unit testing | Business logic and isolated functionality |
+| 🔗 Integration testing | API, database and service integration |
+| 🖥️ End-to-end testing | Playwright browser automation |
+| 📱 Responsive testing | Desktop, mobile and tablet validation |
+| ♿ Accessibility | axe-core and automated WCAG checks |
+| 🔒 Security | CodeQL and dependency vulnerability scanning |
+| 📊 Code quality | ESLint, TypeScript and coverage gates |
+| ⚡ Performance | Lighthouse CI and load testing |
+| 🚀 Deployment | Production smoke testing and API health |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081124,45:164E82,75:5B21B6,100:E44C8C&amp;height=125&amp;section=footer&amp;animation=fadeIn" width="100%" alt="Animated wave footer in dark blue, violet, and pink" />
+---
 
-<sub>Built with curiosity, attention to detail, and a preference for clear code.</sub>
+## 🚀 Featured Engineering Projects
+
+### 🌐 DW-Professional
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+
+A full-stack professional portfolio demonstrating accessible frontend engineering, protected administration, API integration, automated testing and live CI/CD evidence.
+
+**[Source Code](https://github.com/domwokorach/DW-Professional) | [Live Application](https://www.dominicwokorach.me/)**
+
+### 🛡️ Detection Monitor
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+
+A UK-focused transaction monitoring and AML investigation portfolio platform featuring configurable risk screening, analyst workflows and hash-linked audit trails.
+
+**[Source Code](https://github.com/domwokorach/Detection-Monitor)**
+
+### 🏦 Meridian Digital Banking
+
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+
+A full-stack banking simulation demonstrating authentication, user-scoped financial APIs, transactional transfers, idempotency and accurate monetary arithmetic.
+
+**[Source Code](https://github.com/domwokorach/Meridian-Digital-Banking)**
+
+### 💳 PayFlow Acceptance Solution
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
+
+A sandbox payment-acceptance project featuring an operations dashboard and documented payment API and double-entry ledger architecture.
+
+**[Source Code](https://github.com/domwokorach/PayFlow-Acceptance-Solution)**
+
+### 👥 HR Connect
+
+![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+
+A cross-platform HR management application with role-based permissions, employee workflows and database-backed services.
+
+**[Source Code](https://github.com/domwokorach/HR-Connect)**
+
+### ⚙️ Engineering Workspace
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub_API-181717?logo=github&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+
+A developer workspace integrating GitHub OAuth, repository browsing, code editing, issues, pull requests and CI dashboards.
+
+**[Source Code](https://github.com/domwokorach/Workspace-Teams)**
+
+> Financial applications are independent portfolio simulations and sandbox projects, not regulated financial services.
+
+---
+
+## 🔄 CI/CD & Engineering Evidence
+
+<div align="center">
+
+![Jenkins](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Automation-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-Deployment-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+</div>
+
+### Live GitHub Actions Status — DW-Professional
+
+[![CI](https://github.com/domwokorach/DW-Professional/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/domwokorach/DW-Professional/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/domwokorach/DW-Professional/actions/workflows/codeql.yml/badge.svg?branch=master)](https://github.com/domwokorach/DW-Professional/actions/workflows/codeql.yml)
+[![Security](https://github.com/domwokorach/DW-Professional/actions/workflows/security.yml/badge.svg?branch=master)](https://github.com/domwokorach/DW-Professional/actions/workflows/security.yml)
+[![Accessibility](https://github.com/domwokorach/DW-Professional/actions/workflows/accessibility.yml/badge.svg?branch=master)](https://github.com/domwokorach/DW-Professional/actions/workflows/accessibility.yml)
+
+### 📈 Selected Historical Engineering Results
+
+| Metric | Recorded result |
+|---|---|
+| Jenkins Build #23 | ✅ Passed |
+| Automated tests | 102/102 |
+| Failed tests | 0 |
+| Line coverage | 83.09% |
+| Branch coverage | 82.98% |
+| Function coverage | 84.54% |
+| axe-core audits | 20 completed |
+| Reported accessibility violations | 0 |
+
+Jenkins evidence: 28 November 2026, commit `6cbcbd6`.
+
+Accessibility evidence: 2 December 2026, commit `e65cc91`.
+
+These are historical, commit-specific results. Live workflow badges reflect actual current outcomes, including failures. The December execution contains separate functional E2E failures. Automated accessibility checks do not establish full WCAG compliance.
+
+### 📂 Inspect My Engineering Evidence
+
+- [Jenkins Build Evidence](https://github.com/domwokorach/DW-Professional#jenkins-evidence)
+- [GitHub Actions Workflows](https://github.com/domwokorach/DW-Professional/actions)
+- [Jenkins Pipeline Configuration](https://github.com/domwokorach/DW-Professional/blob/master/Jenkinsfile)
+- [Testing Documentation](https://github.com/domwokorach/DW-Professional/blob/master/docs/TESTING.md)
+- [System Architecture](https://github.com/domwokorach/DW-Professional/blob/master/docs/ARCHITECTURE.md)
+- [Live Engineering Status API](https://www.dominicwokorach.me/api/engineering/status)
+
+---
+
+## 🎯 Engineering Principles
+
+| Principle | Objective |
+|---|---|
+| ✅ Correctness | Validate critical application behaviour |
+| 🔄 Reliability | Repeatable builds and automated regression testing |
+| 🔐 Security | Protect sensitive data and enforce authorisation |
+| ♿ Accessibility | Build inclusive user experiences |
+| ⚡ Performance | Deliver responsive, efficient applications |
+| 🧱 Maintainability | Modular architecture and reusable components |
+| 📚 Documentation | Clear technical decisions and reproducible setup |
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=domwokorach&rank_icon=percentile&include_all_commits=true&theme=github_dark&hide_border=true" width="54%" alt="GitHub activity statistics"/>
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=domwokorach&layout=compact&theme=github_dark&hide_border=true" width="42%" alt="Repository language distribution"/>
+
+</div>
+
+### 🗓️ Contribution Activity
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="3D visualisation of GitHub contributions"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I welcome conversations about Software Engineer, Full Stack Developer and Frontend Engineer opportunities, particularly where reliable systems, engineering quality and thoughtful product design matter.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-164E82?style=for-the-badge&logo=vercel&logoColor=white)](https://www.dominicwokorach.me/)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dominic-w-3673523b)
+[![Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/domwokorach?tab=repositories)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081124,50:164E82,100:5B21B6&height=110&section=footer" width="100%" alt="Profile footer"/>
 
 </div>
 
