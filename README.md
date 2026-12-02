@@ -80,10 +80,6 @@ Telecom Customer Portal	Customer self-service and mobile/web development
 </details>03 / Live engineering status
 I use automated testing and CI/CD to make application quality inspectable and reproducible. The following live workflow badges link to actual GitHub Actions runs, including unsuccessful runs when they occur.
 <div align="center">
-  <a href="https://github.com/domwokorach/DW-Professional/actions/workflows/ci.yml"><img src="https://github.com/domwokorach/DW-Professional/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI workflow status" /></a>
-  <a href="https://github.com/domwokorach/DW-Professional/actions/workflows/codeql.yml"><img src="https://github.com/domwokorach/DW-Professional/actions/workflows/codeql.yml/badge.svg?branch=master" alt="CodeQL workflow status" /></a>
-  <a href="https://github.com/domwokorach/DW-Professional/actions/workflows/security.yml"><img src="https://github.com/domwokorach/DW-Professional/actions/workflows/security.yml/badge.svg?branch=master" alt="Security workflow status" /></a>
-  <a href="https://github.com/domwokorach/DW-Professional/actions/workflows/lighthouse.yml"><img src="https://github.com/domwokorach/DW-Professional/actions/workflows/lighthouse.yml/badge.svg?branch=master" alt="Lighthouse CI workflow status" /></a>
 </div>Code coverage — verified snapshot
 <div align="center">
   <a href="https://github.com/domwokorach/DW-Professional/actions/runs/46885528159/job/143475553531"><img src="https://img.shields.io/badge/Tests-697%20passed-238636?style=for-the-badge" alt="697 automated tests passed in the recorded coverage suite" /></a>
