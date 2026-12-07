@@ -20,54 +20,53 @@ Product engineering	Financial technology simulations, business workflows and dev
 
 
 02 / Featured engineering projects
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 <a href="https://github.com/domwokorach/DW-Professional"><img width="100%" src="https://raw.githubusercontent.com/domwokorach/DW-Professional/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/docs/images/portfolio-hero.png" alt="DW-Professional portfolio homepage screenshot" /></a>
+
 <h3>DW-Professional</h3>
+
 <p>Full-stack portfolio with accessible interfaces, protected administration, API integrations and commit-linked CI/CD evidence.</p>
+
 <img src="https://skillicons.dev/icons?i=nextjs,react,ts,prisma,postgres&amp;perline=5" alt="Next.js, React, TypeScript, Prisma and PostgreSQL" />
+
 <p><a href="https://github.com/domwokorach/DW-Professional"><b>Source code</b></a> · <a href="https://www.dominicwokorach.me/en-gb">Live application</a> · <a href="https://github.com/domwokorach/DW-Professional/blob/master/docs/ARCHITECTURE.md">Architecture</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/domwokorach/Detection-Monitor"><img width="100%" src="https://raw.githubusercontent.com/domwokorach/Detection-Monitor/master/docs/images/dashboard-overview.png" alt="Detection Monitor AML command centre using simulated data" /></a>
-<h3>Detection Monitor</h3>
-<p>UK-focused transaction screening and AML investigation MVP with configurable rules, risk scoring, case management and hash-linked audit history.</p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,postgres,redis,docker&amp;perline=6" alt="Python, FastAPI, React, PostgreSQL, Redis and Docker" />
-<p><a href="https://github.com/domwokorach/Detection-Monitor"><b>Source code &amp; documentation</b></a></p>
-</td>
+</div>
+
+### Selected Live Engineering Applications
+
+<table>
+<thead>
+<tr>
+<th align="left">Project</th>
+<th align="left">Category and focus</th>
+<th align="left">Live application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top"><b>UI Digital Transformation</b></td>
+<td valign="top"><b>Frontend Engineering &amp; Digital Transformation</b><br />Digital transformation showcase of a simulated engineering workspace: banking UI, Git workflow, code review, automated tests and a Jenkins CI/CD pipeline, using fictional data.</td>
+<td valign="top"><a href="https://ui-digital-transformation.vercel.app/">Open UI Digital Transformation</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/domwokorach/Meridian-Digital-Banking"><img width="100%" src="https://raw.githubusercontent.com/domwokorach/Meridian-Digital-Banking/master/docs/assets/meridian-homepage-banner.png" alt="Meridian fictional digital banking homepage" /></a>
-<h3>Meridian Digital Banking</h3>
-<p>Banking simulation demonstrating user-scoped APIs, financial arithmetic, authentication, idempotency and transactional fund transfers.</p>
-<img src="https://skillicons.dev/icons?i=java,spring,react,ts,postgres&amp;perline=5" alt="Java, Spring Boot, React, TypeScript and PostgreSQL" />
-<p><a href="https://github.com/domwokorach/Meridian-Digital-Banking"><b>Source code &amp; documentation</b></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/domwokorach/PayFlow-Acceptance-Solution"><img width="100%" src="https://raw.githubusercontent.com/domwokorach/PayFlow-Acceptance-Solution/master/docs/images/payments.png" alt="PayFlow sandbox payments operations dashboard" /></a>
-<h3>PayFlow Acceptance Solution</h3>
-<p>Sandbox payment-acceptance dashboard and documented payments API and double-entry ledger architecture. See the repository for implementation scope.</p>
-<img src="https://skillicons.dev/icons?i=nextjs,ts,java,spring,postgres,docker&amp;perline=6" alt="Next.js, TypeScript, Java, Spring Boot, PostgreSQL and Docker" />
-<p><a href="https://github.com/domwokorach/PayFlow-Acceptance-Solution"><b>Source code &amp; documentation</b></a></p>
-</td>
+<td valign="top"><b>Enterprise React Design System</b></td>
+<td valign="top"><b>Web Accessibility &amp; Design Systems</b><br />Enterprise React design system showcase focused on reusable UI components, accessibility and consistent digital experiences.</td>
+<td valign="top"><a href="https://enterprise-react-design-system.vercel.app/">Open Enterprise React Design System</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3>HR Connect</h3>
-<p>Cross-platform HR management with role-based access, employee workflows and an Express API backed by PostgreSQL.</p>
-<img src="https://skillicons.dev/icons?i=react,ts,express,prisma,postgres&amp;perline=5" alt="React Native, TypeScript, Express, Prisma and PostgreSQL" />
-<p><a href="https://github.com/domwokorach/HR-Connect"><b>Source code &amp; documentation</b></a></p>
-</td>
-<td width="50%" valign="top">
-<h3>Engineering Workspace</h3>
-<p>Developer workspace with GitHub OAuth, repository browsing, code editing, pull requests and CI dashboards. Realtime collaboration remains in development.</p>
-<img src="https://skillicons.dev/icons?i=nextjs,ts,prisma,postgres,github&amp;perline=5" alt="Next.js, TypeScript, Prisma, PostgreSQL and GitHub API" />
-<p><a href="https://github.com/domwokorach/Workspace-Teams"><b>Source code &amp; documentation</b></a></p>
-</td>
+<td valign="top"><b>Python Catalogue Service</b></td>
+<td valign="top"><b>Python &amp; Backend Engineering</b><br />Catalogue service project demonstrating service-oriented application development and catalogue management, with an API explorer for basket evaluation, charges and refunds using fictional data.</td>
+<td valign="top"><a href="https://catalogue-services.vercel.app/">Open Python Catalogue Service</a></td>
 </tr>
-</table>Financial applications are independent portfolio simulations or sandbox projects, not live regulated financial services. Screenshots show demonstration environments; repository documentation distinguishes implemented, demo-only and planned features.
+<tr>
+<td valign="top"><b>PayFlow Acceptance Solution</b></td>
+<td valign="top"><b>Platform Engineering &amp; Financial Technology</b><br />Sandbox payment-acceptance platform showcasing payments operations and financial technology workflows. Simulated payments only.</td>
+<td valign="top"><a href="https://pay-flow-acceptance-solution.vercel.app/">Open PayFlow Acceptance Solution</a></td>
+</tr>
+</tbody>
+</table>
+
+Financial applications are independent portfolio simulations or sandbox projects, not live regulated financial services. Screenshots show demonstration environments; repository documentation distinguishes implemented, demo-only and planned features.
 
 <details>
 <summary><b>Additional projects and experiments</b></summary>Project	Focus
