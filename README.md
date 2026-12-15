@@ -7,9 +7,9 @@
   <a href="#01--about-me"><b><ins>About Me</ins></b></a> &nbsp;
   <a href="#05--featured-engineering-project-gallery">Projects</a> &nbsp;
   <a href="#03--technical-skills-and-technology-stack">Skills</a> &nbsp;
-  <a href="#12--github-contributions-and-statistics">Contributions</a> &nbsp;
+  <a href="#08--github-contributions-and-statistics">Contributions</a> &nbsp;
   <a href="#github-statistics">Statistics</a> &nbsp;
-  <a href="#13--contact">Contact</a>
+  <a href="#09--contact">Contact</a>
 </p>
 
 <hr>
@@ -209,7 +209,7 @@ Financial applications are independent portfolio simulations or sandbox projects
 | CI/CD and delivery | GitHub Actions, Jenkins, Docker and Vercel deployments with smoke checks |
 | Accessibility engineering | axe-core scans, keyboard and reduced-motion patterns (automated checks do not establish full WCAG conformance) |
 
-## 11 / Current focus and learning objectives
+## 07 / Current focus and learning objectives
 
 - Continuing development of **PayFlow** (sandbox only), including its optional Visa Acceptance sandbox integration.
 - Raising **DW-Professional** coverage from its recorded 81.84% towards the 90% target, and resolving the failing browser tests reported above.
@@ -217,7 +217,7 @@ Financial applications are independent portfolio simulations or sandbox projects
 
 <sub>Open-source contributions and professional certifications are not listed because none are claimed here.</sub>
 
-## 12 / GitHub contributions and statistics
+## 08 / GitHub contributions and statistics
 
 <div align="center">
   <img src="./assets/contributions/space-shooter.gif" width="96%" alt="Space Shooter animation generated from my public GitHub contribution graph" />
@@ -244,7 +244,7 @@ Financial applications are independent portfolio simulations or sandbox projects
 </div>
 </details>
 
-## 13 / Contact
+## 09 / Contact
 
 <div align="center">
 
