@@ -373,6 +373,7 @@ I welcome conversations about Software Engineer, Backend, Full Stack and FinTech
 
 <a href="https://www.linkedin.com/in/dominic-w-3673523b/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://www.dominicwokorach.me/en-gb"><img src="https://img.shields.io/badge/Visit_My_Portfolio-164E82?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit professional portfolio" /></a>
+<a href="https://www.dominicwokorach.me/en-gb#contact"><img src="https://img.shields.io/badge/Contact_Me-5B21B6?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white" alt="Contact me through my portfolio" /></a>
 <a href="https://github.com/domwokorach"><img src="https://img.shields.io/badge/GitHub_Profile-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" /></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081124,45:164E82,100:5B21B6&amp;height=110&amp;section=footer" alt="Decorative blue and violet footer" />
