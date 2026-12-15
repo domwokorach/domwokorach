@@ -10,7 +10,7 @@
   <a href="https://github.com/domwokorach/DW-Professional/actions"><img src="https://img.shields.io/badge/Engineering_Evidence-5B21B6?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="Engineering evidence in GitHub Actions" /></a>
 </div>
 
-<p align="center">[About](#01--about-me) · [Specialisations](#02--engineering-specialisations) · [Flagship](#03--dw-professional-flagship-application) · [Project gallery](#04--featured-engineering-project-gallery) · [Competencies](#05--technical-competencies) · [Evidence](#06--engineering-evidence-and-code-coverage) · [Testing](#07--automated-testing-and-quality-assurance) · [Architecture](#08--software-architecture-and-cicd) · [Toolkit](#09--technology-toolkit) · [Other projects](#10--additional-engineering-projects) · [Activity](#11--github-contributions-and-statistics) · [Contact](#12--contact)</p>
+[About](#01--about-me) · [Specialisations](#02--engineering-specialisations) · [Flagship](#03--dw-professional-flagship-application) · [Project gallery](#04--featured-engineering-project-gallery) · [Competencies](#05--technical-competencies) · [Evidence](#06--engineering-evidence-and-code-coverage) · [Testing](#07--automated-testing-and-quality-assurance) · [Architecture](#08--software-architecture-and-cicd) · [Toolkit](#09--technology-toolkit) · [Other projects](#10--additional-engineering-projects) · [Activity](#11--github-contributions-and-statistics) · [Contact](#12--contact)
 
 ## 01 / About me
 
@@ -22,13 +22,13 @@ I build accessible, API-driven web and mobile applications, combining thoughtful
 
 ## 02 / Engineering specialisations
 
-| Specialisation | What I build | Where to see it |
-| --- | --- | --- |
-| UI engineering | Responsive, accessible interfaces; defect resolution; frontend maintenance | [Meridian Bank](#project-01--ui-engineering) |
-| Design systems | Token-driven React component libraries with documented accessibility and motion patterns | [Enterprise React Design System](#project-02--design-system) |
-| Python backend | REST microservices with structured business rules and automated validation | [CATS Catalogue Services](#project-03--python-backend-engineering) |
-| Platform and fintech | Payment lifecycle, double-entry ledger, reconciliation and merchant operations (sandbox) | [PayFlow Acceptance Solution](#project-04--platform-engineering) |
-| Quality and delivery | Unit, integration, browser, accessibility and visual regression testing; CI/CD | [Evidence](#06--engineering-evidence-and-code-coverage) |
+| Specialisation | What I build and where to see it |
+| --- | --- |
+| UI engineering | Responsive, accessible interfaces; defect resolution; frontend maintenance. See: [Meridian Bank](#project-01--ui-engineering) |
+| Design systems | Token-driven React component libraries with documented accessibility and motion patterns. See: [Enterprise React Design System](#project-02--design-system) |
+| Python backend | REST microservices with structured business rules and automated validation. See: [CATS Catalogue Services](#project-03--python-backend-engineering) |
+| Platform and fintech | Payment lifecycle, double-entry ledger, reconciliation and merchant operations (sandbox). See: [PayFlow Acceptance Solution](#project-04--platform-engineering) |
+| Quality and delivery | Unit, integration, browser, accessibility and visual regression testing; CI/CD. See: [Evidence](#06--engineering-evidence-and-code-coverage) |
 
 ## 03 / DW-Professional flagship application
 
@@ -47,10 +47,6 @@ I build accessible, API-driven web and mobile applications, combining thoughtful
 ## 04 / Featured engineering project gallery
 
 Four specialist projects. Select a screenshot to launch the live application, or follow the source link to inspect the implementation and its quality evidence.
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 <a id="project-01--ui-engineering"></a>
 <sub><b>01 · UI ENGINEERING</b></sub>
@@ -75,8 +71,7 @@ Four specialist projects. Select a screenshot to launch the live application, or
 <sub><b>Simulation notice:</b> the terminal, Jenkins pipeline and deployment workflow are simulations. No command executes and nothing is built, pushed or deployed.</sub><br /><br />
 <a href="https://github.com/domwokorach/UI-Digital-Transformation"><b>Source code</b></a> · <a href="https://ui-digital-transformation.vercel.app/"><b>Live application</b></a> · <a href="https://github.com/domwokorach/UI-Digital-Transformation/actions">QA workflows</a> · <a href="https://github.com/domwokorach/UI-Digital-Transformation#readme">Documentation</a>
 
-</td>
-<td width="50%" valign="top">
+---
 
 <a id="project-02--design-system"></a>
 <sub><b>02 · DESIGN SYSTEM</b></sub>
@@ -101,10 +96,7 @@ Four specialist projects. Select a screenshot to launch the live application, or
 <sub><b>Accessibility:</b> WCAG 2.2 AA is a design and testing <i>target</i>. Full conformance has not been independently established; manual assistive-technology testing is outstanding per the project's own documentation.</sub><br /><br />
 <a href="https://github.com/domwokorach/design-system"><b>Source code</b></a> · <a href="https://enterprise-react-design-system.vercel.app/"><b>Live application</b></a> · <a href="https://github.com/domwokorach/design-system/blob/master/docs/accessibility.md">Accessibility</a> · <a href="https://github.com/domwokorach/design-system/blob/master/docs/visual-regression-report.md">Visual regression</a>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
 <a id="project-03--python-backend-engineering"></a>
 <sub><b>03 · PYTHON BACKEND ENGINEERING</b></sub>
@@ -117,16 +109,17 @@ Four specialist projects. Select a screenshot to launch the live application, or
 <b>Technical solution.</b> A Python microservice exposing REST/JSON operations over structured business rules, with an in-browser explorer showing request and response JSON, HTTP status and request IDs.<br /><br />
 <b>Stack.</b><br />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/REST-164E82?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&amp;logo=json&amp;logoColor=white" alt="JSON" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&amp;logo=jenkins&amp;logoColor=white" alt="Jenkins" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&amp;logo=playwright&amp;logoColor=white" alt="Playwright" /><br /><br />
-<b>Core API endpoints</b>
-<table>
-<tr><th>Method</th><th>Endpoint</th><th>Purpose</th></tr>
-<tr><td>POST</td><td><code>/api/v1/evaluate</code></td><td>Validate basket and eligibility</td></tr>
-<tr><td>POST</td><td><code>/api/v1/get-charges</code></td><td>Calculate product charges</td></tr>
-<tr><td>POST</td><td><code>/api/v1/get-available-catalogue</code></td><td>Retrieve eligible products and offers</td></tr>
-<tr><td>POST</td><td><code>/api/v1/refund</code></td><td>Calculate cancellation refunds</td></tr>
-<tr><td>GET</td><td><code>/health</code></td><td>Service health</td></tr>
-<tr><td>GET</td><td><code>/ready</code></td><td>Service readiness</td></tr>
-</table>
+**Core API endpoints**
+
+| Method | Endpoint | Purpose |
+| --- | --- | --- |
+| POST | `/api/v1/evaluate` | Validate basket and eligibility |
+| POST | `/api/v1/get-charges` | Calculate product charges |
+| POST | `/api/v1/get-available-catalogue` | Retrieve eligible products and offers |
+| POST | `/api/v1/refund` | Calculate cancellation refunds |
+| GET | `/health` | Service health |
+| GET | `/ready` | Service readiness |
+
 <b>Key features</b>
 <ul>
 <li>Customer eligibility, product compatibility and offer rules</li>
@@ -137,8 +130,7 @@ Four specialist projects. Select a screenshot to launch the live application, or
 <b>Engineering outcome.</b> An API-driven microservice demonstrating backend development, structured business rules, service architecture and automated validation. All catalogue data is fictional.<br /><br />
 <a href="https://github.com/domwokorach/catalogue-services"><b>Source code</b></a> · <a href="https://catalogue-services.vercel.app/"><b>Live application</b></a> · <a href="https://github.com/domwokorach/catalogue-services/actions">CI workflows</a> · <a href="https://github.com/domwokorach/catalogue-services#readme">Testing documentation</a>
 
-</td>
-<td width="50%" valign="top">
+---
 
 <a id="project-04--platform-engineering"></a>
 <sub><b>04 · PLATFORM ENGINEERING</b></sub>
@@ -163,9 +155,7 @@ Four specialist projects. Select a screenshot to launch the live application, or
 <sub><b>Sandbox notice:</b> PayFlow is an independent portfolio project, not an official Visa product, and is not affiliated with or endorsed by Visa. All data is simulated and no real funds move. It holds no PCI DSS certification or regulatory approval and is not production-ready. Never enter real card data.</sub><br /><br />
 <a href="https://github.com/domwokorach/PayFlow-Acceptance-Solution"><b>Source code</b></a> · <a href="https://pay-flow-acceptance-solution.vercel.app/"><b>Live application</b></a> · <a href="https://github.com/domwokorach/PayFlow-Acceptance-Solution/blob/master/JENKINS.md">Jenkins CI/CD</a> · <a href="https://github.com/domwokorach/PayFlow-Acceptance-Solution#readme">Architecture and testing</a>
 
-</td>
-</tr>
-</table>
+---
 
 Financial applications are independent portfolio simulations or sandbox projects, not live regulated financial services. Screenshots show demonstration environments; each repository distinguishes implemented, demo-only and planned features.
 
