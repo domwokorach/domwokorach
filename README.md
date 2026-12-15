@@ -1,9 +1,11 @@
 <!-- GitHub profile README for domwokorach/domwokorach -->
-<h1>Dominic Wokorach</h1>
+<div align="center">
 
-<p>Software Engineering · Full-Stack · FinTech · DevOps</p>
+<h1 align="center">Dominic Wokorach</h1>
 
-<p>
+<h3 align="center">Software Engineering · Full-Stack · FinTech · DevOps</h3>
+
+<p align="center">
   <a href="#01--about-me"><b><ins>About Me</ins></b></a> &nbsp;
   <a href="#05--featured-engineering-project-gallery">Projects</a> &nbsp;
   <a href="#03--technical-skills-and-technology-stack">Skills</a> &nbsp;
@@ -12,9 +14,11 @@
   <a href="#09--contact">Contact</a>
 </p>
 
+</div>
+
 <hr>
 
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/dominic-w-3673523b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile" /></a>
   <a href="https://www.dominicwokorach.me/en-gb"><img src="https://img.shields.io/badge/Portfolio-164E82?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Professional portfolio" /></a>
   <a href="https://github.com/domwokorach?tab=repositories"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories" /></a>
@@ -224,8 +228,16 @@ Financial applications are independent portfolio simulations or sandbox projects
 <details>
 <summary><b>GitHub statistics and language distribution</b></summary>
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=domwokorach&amp;rank_icon=percentile&amp;include_all_commits=true&amp;theme=github_dark&amp;hide_border=true" width="52%" alt="GitHub activity statistics" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=domwokorach&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" width="44%" alt="Repository language distribution" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=domwokorach&amp;rank_icon=percentile&amp;include_all_commits=true&amp;hide_border=true&amp;theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=domwokorach&amp;rank_icon=percentile&amp;include_all_commits=true&amp;hide_border=true&amp;theme=default" />
+    <img src="https://github-stats-extended.vercel.app/api?username=domwokorach&amp;rank_icon=percentile&amp;include_all_commits=true&amp;hide_border=true&amp;theme=default" width="52%" alt="GitHub activity statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=domwokorach&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=domwokorach&amp;layout=compact&amp;hide_border=true&amp;theme=default" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=domwokorach&amp;layout=compact&amp;hide_border=true&amp;theme=default" width="44%" alt="Repository language distribution" />
+  </picture>
 </div>
 </details>
 
