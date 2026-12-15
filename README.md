@@ -210,7 +210,7 @@ Financial applications are independent portfolio simulations or sandbox projects
 ## 07 / Current focus and learning objectives
 
 - Continuing development of **PayFlow** (sandbox only), including its optional Visa Acceptance sandbox integration.
-- Raising **DW-Professional** coverage from its recorded 81.84% towards the 90% target, and resolving the failing browser tests reported above.
+- Raising **DW-Professional** coverage from its recorded 81.84% towards the 90% target.
 - Completing manual assistive-technology testing for the design system, which is currently outstanding.
 
 <sub>Open-source contributions and professional certifications are not listed because none are claimed here.</sub>
