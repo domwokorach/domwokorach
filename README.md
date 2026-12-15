@@ -23,9 +23,7 @@
 
 ## 01 / About me
 
-**Dominic Wokorach** · Software Engineer · Backend · Full Stack · FinTech · DevOps · United Kingdom
-
-I design and build secure, maintainable software: REST APIs, full-stack web applications and the automated testing and CI/CD that keep them reliable. My work centres on payment systems and financial technology (sandbox projects), with a strong interest in architecture, data integrity and accessible interfaces.
+Software developer focused on backend engineering, full-stack applications and financial technology.
 
 **Currently:** developing [PayFlow](#project-04--platform-engineering), a Spring Boot and Next.js payment acceptance sandbox with an optional Visa Acceptance sandbox connector. It is under active development and is not production-ready.
 
