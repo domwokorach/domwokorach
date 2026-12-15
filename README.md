@@ -1,26 +1,26 @@
 <!-- GitHub profile README for domwokorach/domwokorach -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081124,45:164E82,100:5B21B6&amp;height=240&amp;section=header&amp;text=DOMINIC%20WOKORACH&amp;fontSize=46&amp;fontColor=ffffff&amp;fontAlignY=35&amp;desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%26%20FULL%20STACK%20%7C%20FINTECH%20%7C%20DEVOPS&amp;descSize=16&amp;descAlignY=57" alt="Dominic Wokorach — Software Engineer: backend, full-stack, FinTech and DevOps" />
+<h1>Dominic Wokorach</h1>
 
-  <p><b>Secure, maintainable software, from API to interface to pipeline.</b></p>
+<p>Software Engineering · Full-Stack · FinTech · DevOps</p>
 
+<p>
+  <a href="#01--about-me"><b><ins>About Me</ins></b></a> &nbsp;
+  <a href="#05--featured-engineering-project-gallery">Projects</a> &nbsp;
+  <a href="#03--technical-skills-and-technology-stack">Skills</a> &nbsp;
+  <a href="#07--engineering-evidence-and-code-coverage">Engineering</a> &nbsp;
+  <a href="#12--github-contributions-and-statistics">Contributions</a> &nbsp;
+  <a href="#github-statistics">Statistics</a> &nbsp;
+  <a href="#13--contact">Contact</a>
+</p>
+
+<hr>
+
+<p>
   <a href="https://www.linkedin.com/in/dominic-w-3673523b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile" /></a>
   <a href="https://www.dominicwokorach.me/en-gb"><img src="https://img.shields.io/badge/Portfolio-164E82?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Professional portfolio" /></a>
   <a href="https://github.com/domwokorach?tab=repositories"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories" /></a>
   <a href="https://github.com/domwokorach/DW-Professional/actions"><img src="https://img.shields.io/badge/Engineering_Evidence-5B21B6?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="Engineering evidence in GitHub Actions" /></a>
-</div>
-
-<p align="center">
-  <a href="#01--about-me"><b>About Me</b></a> •
-  <a href="#05--featured-engineering-project-gallery"><b>Projects</b></a> •
-  <a href="#03--technical-skills-and-technology-stack"><b>Skills</b></a> •
-  <a href="#07--engineering-evidence-and-code-coverage"><b>Engineering</b></a> •
-  <a href="#12--github-contributions-and-statistics"><b>Contributions</b></a> •
-  <a href="#github-statistics"><b>Statistics</b></a> •
-  <a href="#13--contact"><b>Contact</b></a>
 </p>
-
-<hr>
 
 ## 01 / About me
 
