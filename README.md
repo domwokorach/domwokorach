@@ -10,7 +10,17 @@
   <a href="https://github.com/domwokorach/DW-Professional/actions"><img src="https://img.shields.io/badge/Engineering_Evidence-5B21B6?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="Engineering evidence in GitHub Actions" /></a>
 </div>
 
-[About](#01--about-me) · [Specialisations](#02--engineering-specialisations) · [Skills](#03--technical-skills-and-technology-stack) · [Flagship](#04--dw-professional-flagship-application) · [Projects](#05--featured-engineering-project-gallery) · [Evidence](#07--engineering-evidence-and-code-coverage) · [Architecture](#09--software-architecture-and-cicd) · [Focus](#11--current-focus-and-learning-objectives) · [Activity](#12--github-contributions-and-statistics) · [Contact](#13--contact)
+<p align="center">
+  <a href="#01--about-me"><b>About Me</b></a> •
+  <a href="#05--featured-engineering-project-gallery"><b>Projects</b></a> •
+  <a href="#03--technical-skills-and-technology-stack"><b>Skills</b></a> •
+  <a href="#07--engineering-evidence-and-code-coverage"><b>Engineering</b></a> •
+  <a href="#12--github-contributions-and-statistics"><b>Contributions</b></a> •
+  <a href="#github-statistics"><b>Statistics</b></a> •
+  <a href="#13--contact"><b>Contact</b></a>
+</p>
+
+<hr>
 
 ## 01 / About me
 
@@ -347,6 +357,8 @@ flowchart TD
   <br />
   <sub>Generated from my public contribution graph with <a href="https://gh-space-shooter.kiyo-n-zane.com/">GitHub Space Shooter</a>. A snapshot, regenerated manually (December 2026). Contributions show activity, not code quality.</sub>
 </div>
+
+<a id="github-statistics"></a>
 
 <details>
 <summary><b>GitHub statistics and language distribution</b></summary>
