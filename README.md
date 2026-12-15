@@ -1,8 +1,8 @@
 <!-- GitHub profile README for domwokorach/domwokorach -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081124,45:164E82,100:5B21B6&amp;height=240&amp;section=header&amp;text=DOMINIC%20WOKORACH&amp;fontSize=46&amp;fontColor=ffffff&amp;fontAlignY=35&amp;desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER%20%7C%20UI%20ENGINEER&amp;descSize=16&amp;descAlignY=57" alt="Dominic Wokorach — Software Engineer, Full Stack Developer and UI Engineer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081124,45:164E82,100:5B21B6&amp;height=240&amp;section=header&amp;text=DOMINIC%20WOKORACH&amp;fontSize=46&amp;fontColor=ffffff&amp;fontAlignY=35&amp;desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%26%20FULL%20STACK%20%7C%20FINTECH%20%7C%20DEVOPS&amp;descSize=16&amp;descAlignY=57" alt="Dominic Wokorach — Software Engineer: backend, full-stack, FinTech and DevOps" />
 
-  <p><b>Software engineering through design, quality and delivery.</b></p>
+  <p><b>Secure, maintainable software, from API to interface to pipeline.</b></p>
 
   <a href="https://www.linkedin.com/in/dominic-w-3673523b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile" /></a>
   <a href="https://www.dominicwokorach.me/en-gb"><img src="https://img.shields.io/badge/Portfolio-164E82?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Professional portfolio" /></a>
@@ -10,13 +10,15 @@
   <a href="https://github.com/domwokorach/DW-Professional/actions"><img src="https://img.shields.io/badge/Engineering_Evidence-5B21B6?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="Engineering evidence in GitHub Actions" /></a>
 </div>
 
-[About](#01--about-me) · [Specialisations](#02--engineering-specialisations) · [Skills](#03--technical-skills-and-technology-stack) · [Flagship](#04--dw-professional-flagship-application) · [Projects](#05--featured-engineering-project-gallery) · [Evidence](#07--engineering-evidence-and-code-coverage) · [Architecture](#09--software-architecture-and-cicd) · [Activity](#11--github-contributions-and-statistics) · [Contact](#12--contact)
+[About](#01--about-me) · [Specialisations](#02--engineering-specialisations) · [Skills](#03--technical-skills-and-technology-stack) · [Flagship](#04--dw-professional-flagship-application) · [Projects](#05--featured-engineering-project-gallery) · [Evidence](#07--engineering-evidence-and-code-coverage) · [Architecture](#09--software-architecture-and-cicd) · [Focus](#11--current-focus-and-learning-objectives) · [Activity](#12--github-contributions-and-statistics) · [Contact](#13--contact)
 
 ## 01 / About me
 
-**Dominic Wokorach** · Software Engineer · Full Stack Developer · UI Engineer
+**Dominic Wokorach** · Software Engineer · Backend · Full Stack · FinTech · DevOps · United Kingdom
 
-I build accessible, API-driven web and mobile applications, combining thoughtful interface design with maintainable architecture, data integrity and automated testing. My projects explore financial technology, banking interfaces, telecommunications catalogues, enterprise design systems and developer tooling.
+I design and build secure, maintainable software: REST APIs, full-stack web applications and the automated testing and CI/CD that keep them reliable. My work centres on payment systems and financial technology (sandbox projects), with a strong interest in architecture, data integrity and accessible interfaces.
+
+**Currently:** developing [PayFlow](#project-04--platform-engineering), a Spring Boot and Next.js payment acceptance sandbox with an optional Visa Acceptance sandbox connector. It is under active development and is not production-ready.
 
 **In 30 seconds:** start with the [DW-Professional flagship application](#04--dw-professional-flagship-application), or launch any of the [four specialist projects](#05--featured-engineering-project-gallery).
 
@@ -27,8 +29,8 @@ I build accessible, API-driven web and mobile applications, combining thoughtful
 | UI engineering | Responsive, accessible interfaces; defect resolution; frontend maintenance. See: [Meridian Bank](#project-01--ui-engineering) |
 | Design systems | Token-driven React component libraries with documented accessibility and motion patterns. See: [Enterprise React Design System](#project-02--design-system) |
 | Python backend | REST microservices with structured business rules and automated validation. See: [CATS Catalogue Services](#project-03--python-backend-engineering) |
-| Platform and fintech | Payment lifecycle, double-entry ledger, reconciliation and merchant operations (sandbox). See: [PayFlow Acceptance Solution](#project-04--platform-engineering) |
-| Quality and delivery | Unit, integration, browser, accessibility and visual regression testing; CI/CD. |
+| FinTech and platform | Payment lifecycle, double-entry ledger, reconciliation and merchant operations (sandbox). See: [PayFlow Acceptance Solution](#project-04--platform-engineering) |
+| Quality and delivery | Unit, integration, browser, accessibility and visual regression testing; CI/CD with GitHub Actions and Jenkins. |
 
 ## 03 / Technical skills and technology stack
 
@@ -330,12 +332,20 @@ flowchart TD
 
 </details>
 
-## 11 / GitHub contributions and statistics
+## 11 / Current focus and learning objectives
+
+- Continuing development of **PayFlow** (sandbox only), including its optional Visa Acceptance sandbox integration.
+- Raising **DW-Professional** coverage from its recorded 81.84% towards the 90% target, and resolving the failing browser tests reported above.
+- Completing manual assistive-technology testing for the design system, which is currently outstanding.
+
+<sub>Open-source contributions and professional certifications are not listed because none are claimed here.</sub>
+
+## 12 / GitHub contributions and statistics
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="96%" alt="3D visualisation of GitHub contributions, generated by the profile workflow" />
+  <img src="./assets/contributions/space-shooter.gif" width="96%" alt="Space Shooter animation generated from my public GitHub contribution graph" />
   <br />
-  <sub>Contribution graphic generated by the scheduled GitHub Actions workflow.</sub>
+  <sub>Generated from my public contribution graph with <a href="https://gh-space-shooter.kiyo-n-zane.com/">GitHub Space Shooter</a>. A snapshot, regenerated manually (December 2026). Contributions show activity, not code quality.</sub>
 </div>
 
 <details>
@@ -346,11 +356,20 @@ flowchart TD
 </div>
 </details>
 
-## 12 / Contact
+<details>
+<summary><b>3D contribution view</b></summary>
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="96%" alt="3D visualisation of GitHub contributions, generated by the profile workflow" />
+  <br />
+  <sub>Generated by the scheduled GitHub Actions workflow.</sub>
+</div>
+</details>
+
+## 13 / Contact
 
 <div align="center">
 
-I welcome conversations about Software Engineer, Full Stack Developer and UI Engineer opportunities, particularly where product design, reliable systems and engineering quality matter.
+I welcome conversations about Software Engineer, Backend, Full Stack and FinTech opportunities, particularly where reliable systems, security and engineering quality matter.
 
 <a href="https://www.linkedin.com/in/dominic-w-3673523b/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://www.dominicwokorach.me/en-gb"><img src="https://img.shields.io/badge/Visit_My_Portfolio-164E82?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit professional portfolio" /></a>
