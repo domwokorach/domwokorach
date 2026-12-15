@@ -22,13 +22,13 @@ I build accessible, API-driven web and mobile applications, combining thoughtful
 
 ## 02 / Engineering specialisations
 
-| Specialisation | What I build | Where to see it |
-| --- | --- | --- |
-| UI engineering | Responsive, accessible interfaces; defect resolution; frontend maintenance | [Meridian Bank](#project-01--ui-engineering) |
-| Design systems | Token-driven React component libraries with documented accessibility and motion patterns | [Enterprise React Design System](#project-02--design-system) |
-| Python backend | REST microservices with structured business rules and automated validation | [CATS Catalogue Services](#project-03--python-backend-engineering) |
-| Platform and fintech | Payment lifecycle, double-entry ledger, reconciliation and merchant operations (sandbox) | [PayFlow Acceptance Solution](#project-04--platform-engineering) |
-| Quality and delivery | Unit, integration, browser, accessibility and visual regression testing; CI/CD | [Evidence](#06--engineering-evidence-and-code-coverage) |
+| Specialisation | What I build and where to see it |
+| --- | --- |
+| UI engineering | Responsive, accessible interfaces; defect resolution; frontend maintenance. See: [Meridian Bank](#project-01--ui-engineering) |
+| Design systems | Token-driven React component libraries with documented accessibility and motion patterns. See: [Enterprise React Design System](#project-02--design-system) |
+| Python backend | REST microservices with structured business rules and automated validation. See: [CATS Catalogue Services](#project-03--python-backend-engineering) |
+| Platform and fintech | Payment lifecycle, double-entry ledger, reconciliation and merchant operations (sandbox). See: [PayFlow Acceptance Solution](#project-04--platform-engineering) |
+| Quality and delivery | Unit, integration, browser, accessibility and visual regression testing; CI/CD. See: [Evidence](#06--engineering-evidence-and-code-coverage) |
 
 ## 03 / DW-Professional flagship application
 
