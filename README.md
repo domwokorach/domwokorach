@@ -10,7 +10,7 @@
   <a href="https://github.com/domwokorach/DW-Professional/actions"><img src="https://img.shields.io/badge/Engineering_Evidence-5B21B6?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="Engineering evidence in GitHub Actions" /></a>
 </div>
 
-[About](#01--about-me) · [Specialisations](#02--engineering-specialisations) · [Flagship](#03--dw-professional-flagship-application) · [Project gallery](#04--featured-engineering-project-gallery) · [Competencies](#05--technical-competencies) · [Evidence](#06--engineering-evidence-and-code-coverage) · [Testing](#07--automated-testing-and-quality-assurance) · [Architecture](#08--software-architecture-and-cicd) · [Toolkit](#09--technology-toolkit) · [Other projects](#10--additional-engineering-projects) · [Activity](#11--github-contributions-and-statistics) · [Contact](#12--contact)
+[About](#01--about-me) · [Specialisations](#02--engineering-specialisations) · [Flagship](#03--dw-professional-flagship-application) · [Project gallery](#04--featured-engineering-project-gallery) · [Activity](#05--github-contributions-and-statistics) · [Contact](#06--contact)
 
 ## 01 / About me
 
@@ -18,7 +18,7 @@
 
 I build accessible, API-driven web and mobile applications, combining thoughtful interface design with maintainable architecture, data integrity and automated testing. My projects explore financial technology, banking interfaces, telecommunications catalogues, enterprise design systems and developer tooling.
 
-**In 30 seconds:** start with the [DW-Professional flagship application](#03--dw-professional-flagship-application), launch any of the [four specialist projects](#04--featured-engineering-project-gallery), or go straight to the [testing and coverage evidence](#06--engineering-evidence-and-code-coverage).
+**In 30 seconds:** start with the [DW-Professional flagship application](#03--dw-professional-flagship-application), or launch any of the [four specialist projects](#04--featured-engineering-project-gallery).
 
 ## 02 / Engineering specialisations
 
@@ -28,7 +28,7 @@ I build accessible, API-driven web and mobile applications, combining thoughtful
 | Design systems | Token-driven React component libraries with documented accessibility and motion patterns. See: [Enterprise React Design System](#project-02--design-system) |
 | Python backend | REST microservices with structured business rules and automated validation. See: [CATS Catalogue Services](#project-03--python-backend-engineering) |
 | Platform and fintech | Payment lifecycle, double-entry ledger, reconciliation and merchant operations (sandbox). See: [PayFlow Acceptance Solution](#project-04--platform-engineering) |
-| Quality and delivery | Unit, integration, browser, accessibility and visual regression testing; CI/CD. See: [Evidence](#06--engineering-evidence-and-code-coverage) |
+| Quality and delivery | Unit, integration, browser, accessibility and visual regression testing; CI/CD. |
 
 ## 03 / DW-Professional flagship application
 
@@ -157,178 +157,7 @@ Four specialist projects. Select a screenshot to launch the live application, or
 
 ---
 
-Financial applications are independent portfolio simulations or sandbox projects, not live regulated financial services. Screenshots show demonstration environments; each repository distinguishes implemented, demo-only and planned features.
-
-## 05 / Technical competencies
-
-| Competency | Demonstrated by |
-| --- | --- |
-| Frontend and UI engineering | Responsive, accessible interfaces in DW-Professional, Meridian Bank and PayFlow |
-| Design systems | Tokens, themes, multi-brand support and component documentation in the Enterprise React Design System |
-| Backend and API design | Python REST microservice (CATS); Spring Boot payments API (PayFlow) |
-| Data integrity | Double-entry ledger, idempotent requests and reconciliation workflows in PayFlow |
-| Automated testing | Unit, integration, component, end-to-end, regression, accessibility and visual regression suites across projects |
-| CI/CD and delivery | GitHub Actions, Jenkins, Docker and Vercel deployments with smoke checks |
-| Accessibility engineering | axe-core scans, keyboard and reduced-motion patterns (automated checks do not establish full WCAG conformance) |
-
-## 06 / Engineering evidence and code coverage
-
-I use automated testing and CI/CD to make quality inspectable. Review [GitHub Actions runs](https://github.com/domwokorach/DW-Professional/actions) for current workflow outcomes, including unsuccessful runs.
-
-### DW-Professional — historical coverage snapshot
-
-<div align="center">
-  <a href="https://github.com/domwokorach/DW-Professional/actions/runs/46885528159/job/143475553531"><img src="https://img.shields.io/badge/Tests-697%20passed-238636?style=for-the-badge" alt="697 automated tests passed in the recorded coverage suite" /></a>
-  <a href="https://github.com/domwokorach/DW-Professional/actions/runs/46885528159/job/143475553531"><img src="https://img.shields.io/badge/Line_coverage-81.84%25-238636?style=for-the-badge" alt="Recorded line coverage: 81.84 percent" /></a>
-  <img src="https://img.shields.io/badge/Coverage_threshold-80%25-164E82?style=for-the-badge" alt="80 percent coverage threshold at the recorded commit" />
-  <img src="https://img.shields.io/badge/Target-Above_90%25-5B21B6?style=for-the-badge" alt="Engineering target: above 90 percent coverage, not yet achieved" />
-</div>
-
-| Metric | Recorded result | Covered / total | 80% threshold |
-| --- | ---: | ---: | --- |
-| Automated tests passed | 697 | — | — |
-| Statements | 81.84% | 18,889 / 23,080 | Met |
-| Branches | 85.53% | 5,696 / 6,659 | Met |
-| Functions | 84.65% | 833 / 984 | Met |
-| Lines | 81.84% | 18,889 / 23,080 | Met |
-| Future target | Above 90% | — | Not yet achieved |
-
-**Evidence:** [Unit, integration and component test job](https://github.com/domwokorach/DW-Professional/actions/runs/46885528159/job/143475553531) · [Workflow run](https://github.com/domwokorach/DW-Professional/actions/runs/46885528159) · [Coverage configuration at tested commit](https://github.com/domwokorach/DW-Professional/blob/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/.c8rc.json)
-
-<sub>Recorded 2 December 2026 at commit <a href="https://github.com/domwokorach/DW-Professional/commit/e65cc914142d9bf38d55ef3c225fac8ffcf0f386">e65cc91</a>. These static badges and figures are a <b>historical snapshot</b>, not live coverage. Coverage uses c8/V8 over the configured source scope. All four 80% thresholds were met; the above-90% target has not been achieved.</sub>
-
-<details>
-<summary><b>Inspect original coverage summary and execution scope</b></summary>
-
-```text
-=============================== Coverage summary ===============================
-Statements   : 81.84% (18889/23080)
-Branches     : 85.53% (5696/6659)
-Functions    : 84.65% (833/984)
-Lines        : 81.84% (18889/23080)
-================================================================================
-```
-
-The coverage-reporting suite published 697 passed, 0 failed and 0 skipped. Separate Playwright execution on the same commit reported **214 passed, 7 failed, 1 flaky and 6 skipped out of 228 tests**. Twenty axe-core scans reported zero violations, but the combined browser job failed ([browser job](https://github.com/domwokorach/DW-Professional/actions/runs/46885528159/job/143475553216)). Automated accessibility scans do not establish complete WCAG conformance.
-
-[Testing documentation](https://github.com/domwokorach/DW-Professional/blob/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/docs/TESTING.md) · [Browser testing documentation](https://github.com/domwokorach/DW-Professional/blob/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/docs/BROWSER_TESTING.md)
-</details>
-
-Current status: [GitHub Actions runs](https://github.com/domwokorach/DW-Professional/actions) · [Production application](https://www.dominicwokorach.me/en-gb)
-
-### Jenkins execution evidence (DW-Professional)
-
-These are archived screenshots of **actual Jenkins executions**. They are distinct from the simulated Jenkins workspace in Meridian Bank.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/domwokorach/DW-Professional/blob/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/docs/evidence/jenkins/pipeline-graph-view.webp"><img width="100%" src="https://raw.githubusercontent.com/domwokorach/DW-Professional/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/docs/evidence/jenkins/pipeline-graph-view.webp" alt="Archived Jenkins pipeline graph for build 23" /></a>
-<b>Jenkins · Pipeline Graph View</b><br />
-<sub>Archived build #23, 28 November 2026, tested commit 6cbcbd6.</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/domwokorach/DW-Professional/blob/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/docs/evidence/jenkins/test-history.webp"><img width="100%" src="https://raw.githubusercontent.com/domwokorach/DW-Professional/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/docs/evidence/jenkins/test-history.webp" alt="Archived Jenkins JUnit test history including successful build 23 and an earlier aborted build" /></a>
-<b>Jenkins · JUnit Test History</b><br />
-<sub>Historical build evidence including 102/102 passing tests in build #23.</sub>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/domwokorach/DW-Professional/blob/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/docs/images/jenkins-build-23.webp"><img width="100%" src="https://raw.githubusercontent.com/domwokorach/DW-Professional/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/docs/images/jenkins-build-23.webp" alt="Archived successful Jenkins build 23 execution and test results" /></a>
-<b>Jenkins · Completed validation pipeline</b><br />
-<sub>Build #23: 102/102 tests passed, 83.09% line coverage in its own measurement scope, 11m 03s pipeline duration.</sub>
-</td>
-</tr>
-</table>
-
-[Jenkins evidence directory](https://github.com/domwokorach/DW-Professional/tree/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/docs/evidence/jenkins) · [Declarative Jenkinsfile](https://github.com/domwokorach/DW-Professional/blob/e65cc914142d9bf38d55ef3c225fac8ffcf0f386/Jenkinsfile)
-
-Historical Jenkins evidence applies to its own tested commit and coverage scope, not the current master branch. GitHub Actions, Jenkins and Vercel outcomes are independent.
-
-## 07 / Automated testing and quality assurance
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&amp;logo=playwright&amp;logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&amp;logo=vitest&amp;logoColor=white" alt="Vitest" />
-  <img src="https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&amp;logo=testinglibrary&amp;logoColor=white" alt="Testing Library" />
-  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&amp;logo=junit5&amp;logoColor=white" alt="JUnit 5" />
-  <img src="https://img.shields.io/badge/axe--core-663399?style=flat-square" alt="axe-core" />
-  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&amp;logo=eslint&amp;logoColor=white" alt="ESLint" />
-  <img src="https://img.shields.io/badge/CodeQL-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="CodeQL" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&amp;logo=jenkins&amp;logoColor=white" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
-</div>
-
-| Test type | Approach | Examples |
-| --- | --- | --- |
-| Unit and component | Vitest, Testing Library, JUnit | DW-Professional, Design System, PayFlow (Vitest) |
-| Integration | HTTP and API-level tests against real handlers | CATS, DW-Professional |
-| End-to-end and functional | Playwright across browsers and responsive viewports | CATS, Meridian Bank, DW-Professional |
-| Regression | Automated suites re-run in CI to catch behavioural change | Documented per project |
-| Accessibility | axe-core scans, keyboard and reduced-motion checks (automated only) | CATS, Meridian Bank, Design System |
-| Visual regression | Playwright screenshot baselines | Meridian Bank, Design System |
-| Security | Dependency audits, CodeQL, validation and server-side authorisation | DW-Professional, PayFlow (gitleaks and Trivy on Jenkins agent) |
-| Coverage | c8/V8 and coverage thresholds | DW-Professional 80%, CATS 90% gate (a threshold, not an achieved result) |
-| Deployment verification | Post-deployment smoke tests | CATS, DW-Professional |
-
-Test and coverage results are reported as recorded, including failures and skipped tests. Each project README holds its own measured results.
-
-## 08 / Software architecture and CI/CD
-
-### Illustrative software delivery architecture
-
-```mermaid
-flowchart TD
-    A[Local Development] --> B[GitHub Repository]
-    B --> C[Pull Request]
-    C --> D[Automated Quality Gates]
-    D --> E[Unit and Integration Tests]
-    D --> F[Browser and Accessibility Tests]
-    D --> G[Security and Coverage Checks]
-    E --> H[Release Review]
-    F --> H
-    G --> H
-    H --> I[Approved Deployment]
-    I --> J[Production Smoke Testing]
-    J --> K[Engineering Evidence]
-```
-
-<sub>Illustrative software delivery architecture. It describes the intended workflow and is not a record of a completed pipeline execution.</sub>
-
-[System architecture](https://github.com/domwokorach/DW-Professional/blob/master/docs/ARCHITECTURE.md) · [Testing strategy](https://github.com/domwokorach/DW-Professional/blob/master/docs/TESTING.md) · [Security policy](https://github.com/domwokorach/DW-Professional/blob/master/SECURITY.md)
-
-## 09 / Technology toolkit
-
-| Discipline | Technologies |
-| --- | --- |
-| Frontend | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,vue,vite&amp;perline=8" alt="React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Vue, Vite" /> |
-| Design systems | <img src="https://skillicons.dev/icons?i=storybook,figma,materialui&amp;perline=3" alt="Storybook, Figma, Material UI" /> and design tokens |
-| Backend | <img src="https://skillicons.dev/icons?i=python,nodejs,java,spring&amp;perline=4" alt="Python, Node.js, Java, Spring Boot" /> and REST APIs |
-| Databases | <img src="https://skillicons.dev/icons?i=postgres,prisma,redis,mongodb&amp;perline=4" alt="PostgreSQL, Prisma, Redis, MongoDB" /> |
-| Testing | <img src="https://skillicons.dev/icons?i=playwright,vitest&amp;perline=2" alt="Playwright, Vitest" /> plus JUnit, axe-core and Testing Library |
-| DevOps | <img src="https://skillicons.dev/icons?i=jenkins,githubactions,docker,git,linux&amp;perline=5" alt="Jenkins, GitHub Actions, Docker, Git, Linux" /> |
-| Cloud and deployment | <img src="https://skillicons.dev/icons?i=aws,vercel&amp;perline=2" alt="AWS, Vercel" /> |
-| Mobile | <img src="https://skillicons.dev/icons?i=react&amp;perline=1" alt="React Native" /> React Native and Expo |
-
-<sub>Technologies represented across portfolio projects and learning work. This is not a claim of mastery of every tool, nor a list of any single application's runtime dependencies.</sub>
-
-## 10 / Additional engineering projects
-
-<details>
-<summary><b>Other projects and experiments</b></summary>
-
-| Project | Focus |
-| --- | --- |
-| Real-Time Flight Tracker | Aviation data and interactive mapping |
-| Meeting Room AI Agent | Python and LangGraph conversational workflows |
-| The Daily Wire | News platform and API integration |
-| macOS-inspired Portfolio | Interactive interface design and state management |
-| Telecom Customer Portal | Customer self-service and mobile/web development |
-
-</details>
-
-## 11 / GitHub contributions and statistics
+## 05 / GitHub contributions and statistics
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="96%" alt="3D visualisation of GitHub contributions, generated by the profile workflow" />
@@ -344,7 +173,7 @@ flowchart TD
 </div>
 </details>
 
-## 12 / Contact
+## 06 / Contact
 
 <div align="center">
 
