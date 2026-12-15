@@ -25,10 +25,6 @@
 
 Software developer focused on backend engineering, full-stack applications and financial technology.
 
-**Currently:** developing [PayFlow](#project-04--platform-engineering), a Spring Boot and Next.js payment acceptance sandbox with an optional Visa Acceptance sandbox connector. It is under active development and is not production-ready.
-
-**In 30 seconds:** start with the [DW-Professional flagship application](#04--dw-professional-flagship-application), or launch any of the [four specialist projects](#05--featured-engineering-project-gallery).
-
 ## 02 / Engineering specialisations
 
 | Specialisation | What I build and where to see it |
