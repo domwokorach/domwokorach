@@ -37,6 +37,7 @@ Software developer focused on backend engineering, full-stack applications and f
 | Design systems | Token-driven React component libraries with documented accessibility and motion patterns. See: [Enterprise React Design System](#project-02--design-system) |
 | Python backend | REST microservices with structured business rules and automated validation. See: [CATS Catalogue Services](#project-03--python-backend-engineering) |
 | FinTech and platform | Payment lifecycle, double-entry ledger, reconciliation and merchant operations (sandbox). See: [PayFlow Acceptance Solution](#project-04--platform-engineering) |
+| Data Platform | Validated data ingestion and processing, analytics dashboards, data quality and governance, and self-service data products. See: [Media Streaming Data Platform](#project-05--data-platform) |
 | Quality and delivery | Unit, integration, browser, accessibility and visual regression testing; CI/CD with GitHub Actions and Jenkins. |
 
 ## 03 / Technical skills and technology stack
@@ -79,7 +80,7 @@ Technologies I have used across portfolio projects and learning work, grouped by
 
 ## 05 / Featured engineering project gallery
 
-Four specialist projects. Select a screenshot to launch the live application, or follow the source link to inspect the implementation and its quality evidence.
+Five specialist projects. Select a screenshot to launch the live application, or follow the source link to inspect the implementation and its quality evidence.
 
 <a id="project-01--ui-engineering"></a>
 <sub><b>01 · UI ENGINEERING</b></sub>
@@ -191,6 +192,32 @@ Four specialist projects. Select a screenshot to launch the live application, or
 <b>Engineering outcome.</b> A full-stack payment acceptance sandbox demonstrating financial technology workflows, transactional integrity, platform engineering and operational visibility.<br /><br />
 <sub><b>Sandbox notice:</b> PayFlow is an independent portfolio project, not an official Visa product, and is not affiliated with or endorsed by Visa. All data is simulated and no real funds move. It holds no PCI DSS certification or regulatory approval and is not production-ready. Never enter real card data.</sub><br /><br />
 <a href="https://github.com/domwokorach/PayFlow-Acceptance-Solution"><b>Source code</b></a> · <a href="https://pay-flow-acceptance-solution.vercel.app/"><b>Live application</b></a> · <a href="https://github.com/domwokorach/PayFlow-Acceptance-Solution/blob/master/JENKINS.md">Jenkins CI/CD</a> · <a href="https://github.com/domwokorach/PayFlow-Acceptance-Solution#readme">Architecture and testing</a>
+
+---
+
+<a id="project-05--data-platform"></a>
+<sub><b>05 · DATA PLATFORM</b></sub>
+
+<h3>Media Streaming Data Platform</h3>
+
+<a href="https://media-streaming-data-platform.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/domwokorach/media-streaming-data-platform/master/docs/images/weekly-analytics.webp" alt="Media Streaming Data Platform weekly analytics dashboard comparing scheduled broadcasts across reporting periods, with viewing figures unavailable" /></a>
+
+<b>Business problem.</b> Consolidate UK television and streaming data into a reliable analytics platform while clearly distinguishing programme schedules, industry statistics and measured audience data.<br /><br />
+<b>Technical solution.</b> A React analytics dashboard backed by FastAPI, with validated ingestion pipelines, cached data sources, idempotent synthetic event processing and a self-service data product platform.<br /><br />
+<b>Stack.</b><br />
+<img src="https://skillicons.dev/icons?i=react,ts,vite,python,fastapi,sqlite,aws,gcp,terraform,docker,githubactions&amp;perline=11" alt="React, TypeScript, Vite, Python, FastAPI, SQLite, AWS, Google Cloud, Terraform, Docker and GitHub Actions" /><br />
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square" alt="Pydantic" /> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="Pytest" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" /><br /><br />
+<b>Key features</b>
+<ul>
+<li>Weekly, monthly and yearly analytics, with reporting-period comparisons and source attribution</li>
+<li>TVmaze schedule ingestion, Ofcom industry statistics and authorised Barb CSV imports</li>
+<li>Schema validation, deduplication, data quality checks, caching and provider status monitoring</li>
+<li>Self-service data product catalogue, manifest validation, approvals, dry runs and audit logging</li>
+<li>Automated testing, GitHub Actions CI, AWS Lambda and S3 integration; optional Google Cloud pipeline infrastructure</li>
+</ul>
+<b>Engineering outcome.</b> An independent data and platform engineering portfolio project demonstrating reproducible ingestion, trustworthy analytics, data governance and internal developer workflows.<br /><br />
+<sub><b>Data notice:</b> Scheduled airtime is not audience measurement. Barb data requires authorised access; unavailable figures are shown as N/A. Ingested viewing events are synthetic, and the Google Cloud event pipeline is configured but not deployed.</sub><br /><br />
+<a href="https://github.com/domwokorach/media-streaming-data-platform"><b>Source code</b></a> · <a href="https://media-streaming-data-platform.vercel.app/"><b>Live application</b></a> · <a href="https://media-streaming-data-platform.vercel.app/docs">API documentation</a> · <a href="https://github.com/domwokorach/media-streaming-data-platform/blob/master/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/domwokorach/media-streaming-data-platform/actions">CI workflows</a>
 
 ---
 
